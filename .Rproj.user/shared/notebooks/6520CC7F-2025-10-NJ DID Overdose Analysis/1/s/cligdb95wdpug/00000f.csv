@@ -1,0 +1,6 @@
+"0","overdispersion23 <- sum(residuals(zinb_model, type = ""pearson"")^2) / df.residual(nb_model_lag)"
+"0","overdispersion23"
+"1","[1]"
+"1"," 0.8992278"
+"1","
+"

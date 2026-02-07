@@ -1,0 +1,4 @@
+"0",""
+"0","# Data dictionary for Arrest"
+"0","knitr::kable(make_data_dictionary(Arrest),"
+"0","             caption = ""Arrest Data Dictionary"")"

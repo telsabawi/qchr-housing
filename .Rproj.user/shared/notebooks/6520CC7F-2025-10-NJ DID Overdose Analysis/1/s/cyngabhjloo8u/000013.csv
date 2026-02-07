@@ -1,0 +1,5 @@
+"0","library(DHARMa)"
+"0",""
+"0","# For original model"
+"0","sim1 <- simulateResiduals(nb_model)"
+"0","plot(sim1)"

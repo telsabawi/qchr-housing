@@ -1,0 +1,4 @@
+"0","library(DHARMa)"
+"0",""
+"0","# Check each model"
+"0","simulateResiduals(nb_model_lag) %>% plot()"

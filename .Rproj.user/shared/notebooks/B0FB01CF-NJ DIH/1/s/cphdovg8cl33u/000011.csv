@@ -1,0 +1,62 @@
+"0",""
+"0","--------"
+"0",""
+"0","# Create Sex summary table"
+"0","sex_counts <- table(dih_df$Sex)"
+"2","G1;H1;Errorh: object 'sex_counts' not found
+Error during wrapup: not that many frames on the stack
+Error: no more error handlers available (recursive errors?); invoking 'abort' restart
+g"
+"0","sex_percent <- round(prop.table(sex_counts) * 100, 1)"
+"2","G1;H1;Errorh: object 'sex_counts' not found
+Error during wrapup: not that many frames on the stack
+Error: no more error handlers available (recursive errors?); invoking 'abort' restart
+g"
+"0","sex_summary <- data.frame("
+"0","  Sex = names(sex_counts),"
+"0","  Count = as.vector(sex_counts),"
+"0","  Percent = paste0(sex_percent, ""%"")"
+"0",")"
+"2","G1;H1;Errorh: object 'sex_counts' not found
+Error during wrapup: not that many frames on the stack
+Error: no more error handlers available (recursive errors?); invoking 'abort' restart
+g"
+"0","# Display nicely with title"
+"0","print(""Table 2: Sex Distribution among Drug-Induced Deaths"")"
+"1","[1] ""Table 2: Sex Distribution among Drug-Induced Deaths""
+"
+"0","kable(sex_summary, col.names = c(""Sex"", ""Count"", ""Percent""), align = ""lrr"")"
+"2","G1;H1;Errorh: object 'sex_summary' not found
+Error during wrapup: not that many frames on the stack
+Error: no more error handlers available (recursive errors?); invoking 'abort' restart
+g"
+"0","--------"
+"0","  # Create count and percent table for County"
+"0","county_counts <- table(dih_df$County)"
+"2","G1;H1;Errorh: object 'county_counts' not found
+Error during wrapup: not that many frames on the stack
+Error: no more error handlers available (recursive errors?); invoking 'abort' restart
+g"
+"0","county_percent <- round(prop.table(county_counts) * 100, 1)"
+"2","G1;H1;Errorh: object 'county_counts' not found
+Error during wrapup: not that many frames on the stack
+Error: no more error handlers available (recursive errors?); invoking 'abort' restart
+g"
+"0","county_summary <- data.frame("
+"0","  County = names(county_counts),"
+"0","  Count = as.vector(county_counts),"
+"0","  Percent = paste0(county_percent, ""%"")"
+"0",")"
+"2","G1;H1;Errorh: object 'county_counts' not found
+Error during wrapup: not that many frames on the stack
+Error: no more error handlers available (recursive errors?); invoking 'abort' restart
+g"
+"0","# Print formatted table"
+"0","print(""Table 3: County Distribution among Drug-Induced Deaths"")"
+"1","[1] ""Table 3: County Distribution among Drug-Induced Deaths""
+"
+"0","kable(county_summary, col.names = c(""County"", ""Count"", ""Percent""), align = ""lrr"")"
+"2","G1;H1;Errorh: object 'county_summary' not found
+Error during wrapup: not that many frames on the stack
+Error: no more error handlers available (recursive errors?); invoking 'abort' restart
+g"

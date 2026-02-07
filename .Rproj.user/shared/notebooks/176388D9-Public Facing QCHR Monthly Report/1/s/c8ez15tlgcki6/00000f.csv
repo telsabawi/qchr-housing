@@ -1,0 +1,28 @@
+"0","#Merge the Data"
+"0","baseline_data$Member_ID <- as.character(baseline_data$""Member ID Number"")"
+"0","recent_data$Member_ID <- as.character(recent_data$""Participant ID"")"
+"0",""
+"0","# Rename columns if necessary "
+"0","colnames(baseline_data) <- sub(""Member_ID_Number"", ""Member_ID"", colnames(baseline_data)) #(I just channged the names in the data sheets themselves, if this doesn't work it is because they reverted back to the original names)#"
+"0","colnames(recent_data) <- sub(""Member_ID_Number"", ""Member_ID"", colnames(recent_data))"
+"0",""
+"0","# Ensure that Member ID columns are of the same type"
+"0","baseline_data$Member_ID <- as.character(baseline_data$""Member_ID"")"
+"0","merged_data <- left_join(baseline_data, recent_data, by = c(""Member_ID"" = ""Member_ID""))"
+"2","G2;H2;Warningh in left_join(baseline_data, recent_data, by = c(Member_ID = ""Member_ID"")) :
+  [38;5;232mDetected an unexpected many-to-many relationship between `x` and `y`.
+[36mℹ[38;5;232m Row 1 of `x` matches multiple rows in `y`.
+[36mℹ[38;5;232m Row 1229 of `y` matches multiple rows in `x`.
+[36mℹ[38;5;232m If a many-to-many relationship is expected, set `relationship = ""many-to-many""` to silence this
+  warning.[39mg
+"
+"0","# Convert ""N/A"" to NA in your data frames"
+"0","merged_data$Baseline_Substance_Use <- as.character(merged_data$'In the last week, how many days would you say you used a substance?') "
+"0","merged_data$Recent_Substance_Use <- as.character(merged_data$'In the last week, how many days has the participant used substances?') "
+"0",""
+"0","merged_data$Baseline_Substance_Use[merged_data$Baseline_Substance_Use == ""N/A""] <- NA"
+"0","merged_data$Recent_Substance_Use[merged_data$Recent_Substance_Use == ""N/A""] <- NA"
+"0",""
+"0","# Convert columns back to numeric, safely handling NA values"
+"0","merged_data$Baseline_Substance_Use <- as.numeric(merged_data$Baseline_Substance_Use)"
+"0","merged_data$Recent_Substance_Use <- as.numeric(merged_data$Recent_Substance_Use)"

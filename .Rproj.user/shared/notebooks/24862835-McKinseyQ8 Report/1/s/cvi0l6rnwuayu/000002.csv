@@ -1,0 +1,15 @@
+"0","```r
+library(dplyr)
+library(tidyr)
+
+# Expand comma-separated responses into multiple rows for proper counting
+employment_changes_count <- new_dataframe %>%
+  select(participant_id, since_last_meeting_has_there_been_any_of_the_following_changes_in_employment_status) %>%
+  separate_rows(since_last_meeting_has_there_been_any_of_the_following_changes_in_employment_status, sep = \",\\s*\") %>% # Expand responses
+  filter(since_last_meeting_has_there_been_any_of_the_following_changes_in_employment_status != \"\") %>% # Remove empty responses
+  group_by(since_last_meeting_has_there_been_any_of_the_following_changes_in_employment_status) %>% # Group by category
+  summarise(total_count = n(), .groups = 'drop') # Count occurrences
+
+# View the result
+print(employment_changes_count)
+```"

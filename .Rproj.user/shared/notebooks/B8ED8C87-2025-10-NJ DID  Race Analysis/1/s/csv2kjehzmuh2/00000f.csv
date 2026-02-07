@@ -1,0 +1,2 @@
+"0","sim_res3 <- simulateResiduals(fittedModel = model_zi)"
+"0","plot(sim_res3)"

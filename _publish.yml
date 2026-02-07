@@ -1,0 +1,4 @@
+- source: project
+  quarto-pub:
+    - id: 55a65549-5089-451e-b90d-ae6765ccc6ab
+      url: https://telsabawi.quarto.pub/qchr-housing-data-dashboards

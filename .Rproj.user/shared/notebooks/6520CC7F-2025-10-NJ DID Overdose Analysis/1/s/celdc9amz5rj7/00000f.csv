@@ -1,0 +1,8 @@
+"0","library(dplyr)"
+"0","#Combine into one dataset"
+"0","combined_data <- full_join("
+"0","  dplyr::select(arrests_by_year, Year, Arrest_Count),"
+"0","  dplyr::select(deaths_by_year, Year, Count),"
+"0","  by = ""Year"""
+"0",")"
+"0",""

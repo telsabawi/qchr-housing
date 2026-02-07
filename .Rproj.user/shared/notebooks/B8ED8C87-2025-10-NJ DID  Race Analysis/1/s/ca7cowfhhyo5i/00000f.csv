@@ -1,0 +1,7 @@
+"0","# Ethnicity summary"
+"0","ethnicity_summary <- Convictions %>%"
+"0","  count(Ethnicity) %>%"
+"0","  mutate(Percent = paste0(round(n / sum(n) * 100, 1), ""%""))"
+"0",""
+"0","kable(ethnicity_summary, col.names = c(""Ethnicity"", ""Count"", ""Percent""),"
+"0","      caption = ""Table: Ethnicity Distribution in Convictions"", align = ""lrr"")"

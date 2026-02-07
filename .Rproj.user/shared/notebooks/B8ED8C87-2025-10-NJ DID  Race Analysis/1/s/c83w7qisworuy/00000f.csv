@@ -1,0 +1,3 @@
+"0","# Create Conviction Year Variable in"
+"0","Convictions$Sentence.Date <- as.Date(Convictions$`Date of Sentence`)"
+"0","Convictions$Sentence.Year <- as.numeric(format(Convictions$Sentence.Date, ""%Y""))"

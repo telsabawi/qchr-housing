@@ -1,0 +1,6 @@
+"0","#Polynomial Lagged model"
+"0","nb_poly_model <- glm.nb("
+"0","  Deaths ~ poly(Arrest_Count_lag1, 2, raw = TRUE) + offset(log(Population)),"
+"0","  data = Arrest_OD_month"
+"0",")"
+"0",""

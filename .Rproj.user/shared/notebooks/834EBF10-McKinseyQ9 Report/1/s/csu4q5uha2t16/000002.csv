@@ -1,0 +1,11 @@
+"1","
+<!-- rnb-frame-begin eyJtZXRhZGF0YSI6eyJjbGFzc2VzIjpbInRibF9kZiIsInRibCIsImRhdGEuZnJhbWUiXSwibnJvdyI6MywibmNvbCI6Miwic3VtbWFyeSI6eyJBIHRpYmJsZSI6WyIzIMOXIDIiXX19LCJyZGYiOiJINHNJQUFBQUFBQUFBMTFRc1U3RE1CUjhUZEtnUmhRcWRlY1Btb1VCUmdiRXlJQ29WQ2JMVFV4ck5iR040eFM2OGVPMFBEczJLcmJrdlBQWmQ3bjNYaDVYdDhXcUFJQVVzaXlGZEl3UXhzdlhwOFU5UUpiZ1lRUVpUR3o5d2tkekJKYWNEUXAza1R4TGo5STMxbUdabkhCaG5icEhBRGU0TDNFL1JJNWpRVnNubURuWGdWenlqcGd0STRwcXd5dXVxRENrNnJWbXdqUUgwakcyNDJKRFdLc2FlV2lSSkZJVG93K1dOSkx3Vm1tNVo5YUI2N05YM256ZUMvN1IvelB2b2xBVExUL0xFTXgya0h6akJ4djZpZE5YRGUxQytrQVdOVFcwZk5lb3g5TXhrbHhJWmJnVUtFcnNJUE5JUE5JUmNkMExtNlJlVk50ZTdCWjMwWFdxeE1iKzAxSERtbnFjbnVGa1NKR2N2RHozOHB5SkRSY3N0TlBRTld1Q2M4MzJIbDdoUE53NFNxWDUzeUFMWkx2U1NFT0RwS2hrRXhqWE9SeC9BZmh3NDJsZEFnQUEifQ== -->
+
+<div data-pagedtable=\"false\">
+  <script data-pagedtable-source type=\"application/json\">
+{\"columns\":[{\"label\":[\"is_the_participant_currently_seeking_employment_or_trying_to_improve_their_employment\"],\"name\":[1],\"type\":[\"chr\"],\"align\":[\"left\"]},{\"label\":[\"unique_participants\"],\"name\":[2],\"type\":[\"int\"],\"align\":[\"right\"]}],\"data\":[{\"1\":\"No\",\"2\":\"30\"},{\"1\":\"Yes\",\"2\":\"12\"},{\"1\":\"NA\",\"2\":\"64\"}],\"options\":{\"columns\":{\"min\":{},\"max\":[10],\"total\":[2]},\"rows\":{\"min\":[10],\"max\":[10],\"total\":[3]},\"pages\":{}}}
+  </script>
+</div>
+
+<!-- rnb-frame-end -->
+"

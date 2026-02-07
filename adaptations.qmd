@@ -1,0 +1,53 @@
+---
+title: "CTI- Program Model Adaptations"
+format: html
+---
+
+## Program Modifications and Adaptations
+
+The Queen City Harm Reduction Housing Program is informed by the Critical Time Intervention–Rapid Rehousing (CTI-RRH) model, an evidence-based approach that combines time-limited rental assistance with phased, intensive case management during critical periods of transition into housing.
+
+While the core components of CTI-RRH guide program implementation, Queen City Harm Reduction has made practice-level adjustments to better meet the needs of people who use drugs and individuals experiencing prolonged or complex episodes of homelessness.
+
+---------------------------------------------------------------------
+
+## Implementing CTI–Rapid Rehousing in a Harm Reduction Setting
+
+The CTI-RRH model builds on the traditional CTI framework by incorporating rental assistance alongside structured phases of support. Queen City Harm Reduction implements this model within a Syringe Services Program, a trusted, low-barrier setting that allows the program to engage individuals who are often unable or unwilling to access traditional housing services.
+
+Embedding CTI-RRH within harm reduction services supports early engagement, continuity of care, and access for participants with active substance use and significant system involvement.
+
+---------------------------------------------------------------------
+
+## Adjusting the Rental Assistance Transition
+
+During early program implementation, staff observed that a fixed six-month transition to full rent responsibility, while appropriate for some participants, created challenges for others—particularly those with longer histories of homelessness, unstable income, or ongoing substance use.
+
+In response, the program introduced a step-down rental contribution approach to better align with participant readiness and financial stability. Under this approach:
+Participants are invited to opt into the step-down model at approximately three months. 
+1. Participants contribute 25% of rent at the three month mark
+2. Contributions then increase to 50% at the five month mark
+3. Participants assume full rent responsibility at six month mark
+
+This adjustment maintained the time-limited nature of CTI-RRH while providing a more gradual transition that supported housing stability for participants with higher needs.
+
+---------------------------------------------------------------------
+
+## Extending the Intervention Period for Participants with Complex Needs
+
+As the program increasingly served participants experiencing chaotic substance use and extended homelessness, it became clear that additional time was often required to complete coordinated entry processes and navigate disability-related systems necessary for access to Permanent Supportive Housing (PSH).
+
+For these participants, the program adapted the CTI-RRH framework to allow for an extended intervention period of up to 12 months. This adjustment provides sufficient time to:
+-Stabilize housing and engagement
+-Complete coordinated entry assessments
+-Navigate disability determination and documentation requirements
+-Support transitions to long-term housing resources, including PSH
+
+This modification reflects the realities of system timelines rather than a departure from the CTI-RRH model’s core principles.
+
+---------------------------------------------------------------------
+
+## Fidelity and Continuous Improvement
+
+These adjustments reflect Queen City Harm Reduction’s commitment to model fidelity paired with responsive implementation. Changes are informed by participant experience, observed outcomes, and the structural barriers faced by the population served.
+The program remains grounded in the core elements of CTI-RRH while adapting delivery to promote equitable access, housing stability, and sustained engagement.

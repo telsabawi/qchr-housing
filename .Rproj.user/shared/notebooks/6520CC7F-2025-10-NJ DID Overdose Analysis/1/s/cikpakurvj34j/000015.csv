@@ -1,0 +1,3 @@
+"0","# For lagged model"
+"0","sim2 <- simulateResiduals(nb_model_lag)"
+"0","plot(sim2)"

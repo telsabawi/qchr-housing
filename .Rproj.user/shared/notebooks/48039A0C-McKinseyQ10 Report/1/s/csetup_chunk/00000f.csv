@@ -1,0 +1,6 @@
+"0","knitr::opts_chunk$set("
+"0","  echo = FALSE,       # Hide code in the output"
+"0","  message = FALSE,    # Suppress messages"
+"0","  warning = FALSE,     # Suppress warnings"
+"0","  include = TRUE  "
+"0","  )"

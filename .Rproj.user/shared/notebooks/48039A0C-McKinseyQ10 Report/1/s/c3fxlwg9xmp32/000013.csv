@@ -1,0 +1,7 @@
+"0","# Calculate and display the average number of nights unsheltered"
+"0","new_dataframe %>%"
+"0","  summarise(avg_nights_unsheltered = mean(if_unhoused_the_number_of_night_unsheltered_in_the_previous_week, na.rm = TRUE)) %>%"
+"0","  kable("
+"0","    col.names = c(""Average Nights Unsheltered""),"
+"0","    caption = ""Table: Average Number of Nights Unsheltered (Past Week)"""
+"0","  )"

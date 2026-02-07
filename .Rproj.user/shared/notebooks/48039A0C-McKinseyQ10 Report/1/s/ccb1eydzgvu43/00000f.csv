@@ -1,0 +1,8 @@
+"0","library(dplyr)"
+"0","# Count occurrences of each response"
+"0","reject<- new_dataframe %>%"
+"0","  group_by(did_the_participant_fail_to_qualify_for_the_units) %>% # Group by response"
+"0","  summarise(total_count = n(), .groups = 'drop') # Count occurrences"
+"0",""
+"0","# View the result"
+"0","print(reject)"

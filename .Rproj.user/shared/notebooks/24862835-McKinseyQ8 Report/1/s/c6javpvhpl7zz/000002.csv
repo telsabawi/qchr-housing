@@ -1,0 +1,15 @@
+"0","```r
+# Assuming the cleaned data is stored in a dataframe called `cleaned_data`
+
+# Subset the data for dates between 10/1/2024 and 12/31/2024 (inclusive)
+filtered_data <- data %>%
+  filter(date_of_meeting >= as.Date(\"2024-10-01\") & date_of_meeting <= as.Date(\"2024-12-31\"))
+
+# Save the filtered data as a new dataframe
+new_dataframe <- filtered_data
+
+# Inspect the new dataframe
+str(new_dataframe)
+head(new_dataframe)
+
+```"

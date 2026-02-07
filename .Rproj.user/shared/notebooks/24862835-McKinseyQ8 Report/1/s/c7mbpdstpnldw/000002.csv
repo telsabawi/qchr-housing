@@ -1,0 +1,8 @@
+"0","```r
+# Calculate the average number of nights unsheltered
+average_nights_unsheltered <- new_dataframe %>%
+  summarise(avg_nights_unsheltered = mean(if_unhoused_the_number_of_night_unsheltered_in_the_previous_week, na.rm = TRUE))
+
+# View the result
+print(average_nights_unsheltered)
+```"

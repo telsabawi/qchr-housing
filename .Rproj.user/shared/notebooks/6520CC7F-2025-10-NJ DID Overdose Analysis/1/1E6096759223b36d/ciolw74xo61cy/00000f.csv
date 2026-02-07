@@ -1,0 +1,8 @@
+"0","library(dplyr)"
+"0",""
+"0","conv_data <- combined_df_3_filtered %>%"
+"0","  dplyr::select(Month_Date, Year, Deaths, Conv_Count, Population) %>%"
+"0","  arrange(Month_Date) %>%"
+"0","  mutate(Conv_Count_lag1 = lag(Conv_Count, 1))"
+"2","Error: object 'combined_df_3_filtered' not found
+"

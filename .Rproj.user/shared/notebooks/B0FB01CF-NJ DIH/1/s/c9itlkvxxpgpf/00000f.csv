@@ -1,0 +1,5 @@
+"0","#import files"
+"0","Opra_History <- read.csv(""~/Library/CloudStorage/Dropbox/1-Research/New Jersey DIH Data/data/Opra_History.csv"")"
+"0","Opra_details <- read.csv(""~/Library/CloudStorage/Dropbox/1-Research/New Jersey DIH Data/data/Opra_details.csv"")"
+"0","#merge files"
+"0","merged_df <- merge(Opra_details, Opra_History, by = ""Root.Offender.id"")"

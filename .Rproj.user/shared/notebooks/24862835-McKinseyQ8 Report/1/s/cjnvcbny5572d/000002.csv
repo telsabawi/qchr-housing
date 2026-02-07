@@ -1,0 +1,12 @@
+"0","```r
+# Count unique participants by their response to seeking employment
+employment_status_count <- new_dataframe %>%
+  group_by(participant_id, is_the_participant_currently_seeking_employment_or_trying_to_improve_their_employment) %>% # Group by participant and response
+  summarise(count = n(), .groups = 'drop') %>% # Ensure uniqueness
+  ungroup() %>% # Ungroup to remove unnecessary grouping
+  group_by(is_the_participant_currently_seeking_employment_or_trying_to_improve_their_employment) %>% # Regroup by response
+  summarise(unique_participants = n(), .groups = 'drop') # Count unique participants for each response
+
+# View the result
+print(employment_status_count)
+```"

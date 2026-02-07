@@ -1,0 +1,28 @@
+"0","library(skimr)"
+"0","skim(Convictions)"
+"1","── Data Summary ────────────────────────
+"
+"1","                           Values     
+"
+"1","Name                       Convictions
+"
+"1","Number of rows             385        
+"
+"1","Number of columns          10         
+"
+"1","_______________________               
+"
+"1","Column type frequency:                
+"
+"1","  character                6          
+"
+"1","  Date                     1          
+"
+"1","  numeric                  1          
+"
+"1","  POSIXct                  2          
+"
+"1","________________________              
+"
+"1","Group variables            None       
+"

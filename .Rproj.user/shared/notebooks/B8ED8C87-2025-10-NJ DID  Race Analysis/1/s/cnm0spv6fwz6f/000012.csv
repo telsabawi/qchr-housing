@@ -1,0 +1,24 @@
+"0","library(skimr)"
+"0","skim(Arrest)"
+"1","── Data Summary ────────────────────────
+"
+"1","                           Values
+"
+"1","Name                       Arrest
+"
+"1","Number of rows             334   
+"
+"1","Number of columns          11    
+"
+"1","_______________________          
+"
+"1","Column type frequency:           
+"
+"1","  character                10    
+"
+"1","  numeric                  1     
+"
+"1","________________________         
+"
+"1","Group variables            None  
+"

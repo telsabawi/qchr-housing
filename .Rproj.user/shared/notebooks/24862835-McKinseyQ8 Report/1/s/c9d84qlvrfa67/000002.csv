@@ -1,0 +1,13 @@
+"0","```r
+# Assuming the subsetted data is stored in `new_dataframe`
+
+# Group by month and year, then count the number of observations
+monthly_counts <- new_dataframe %>%
+  mutate(meeting_month = format(date_of_meeting, \"%Y-%m\")) %>% # Extract year-month as a string
+  group_by(meeting_month) %>% # Group by month
+  summarise(observations = n()) %>% # Count the number of rows
+  arrange(meeting_month) # Arrange by month
+
+# View the monthly counts
+print(monthly_counts)
+```"

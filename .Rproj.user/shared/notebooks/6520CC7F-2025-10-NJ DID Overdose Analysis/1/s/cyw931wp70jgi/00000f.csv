@@ -1,0 +1,11 @@
+"0","library(dplyr)"
+"0","library(ggplot2)"
+"0",""
+"0","# 🧠 Step 1: Summarize convictions by county using the Bayesian-pooled dataset"
+"0",""
+"0","county_conv_totals <- combined_df_county_Bay2 %>%"
+"0","group_by(County) %>%"
+"0","summarise(Total_Convictions = sum(Convictions, na.rm = TRUE)) %>%"
+"0","arrange(desc(Total_Convictions))"
+"2","Error: object 'combined_df_county_Bay2' not found
+"
