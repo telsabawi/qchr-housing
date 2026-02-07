@@ -1,2 +1,0 @@
-"0","sim_res <- simulateResiduals(fittedModel = model_mixed)"
-"0","plot(sim_res)"

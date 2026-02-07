@@ -1,8 +1,0 @@
-"0","#Spline model"
-"0","library(splines)"
-"0",""
-"0","nb_spline_model <- glm.nb("
-"0","  Deaths ~ ns(Arrest_Count_lag1, df = 3) + offset(log(Population)),"
-"0","  data = Arrest_OD_month"
-"0",")"
-"0",""

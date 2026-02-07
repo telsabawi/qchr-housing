@@ -1,8 +1,0 @@
-"0","summary_satisfaction <- CTI_Tracker %>%"
-"0","  group_by(`Satisfied with Services`) %>%"
-"0","  summarise(Count = n(), .groups = ""drop"") %>%"
-"0","  pivot_wider(names_from = `Satisfied with Services`, values_from = Count, values_fill = 0) %>%"
-"0","  mutate(`Grand Total` = rowSums(across(where(is.numeric))))"
-"2","Error in mutate(., `Grand Total` = rowSums(across(where(is.numeric)))) : 
-  could not find function ""mutate""
-"

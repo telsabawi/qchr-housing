@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.RDataTmp
+.Ruserdata
+*.Rproj
+
+# Quarto build/cache (keep docs/ if you use it for GitHub Pages)
+_site/
+.quarto/
+_cache/

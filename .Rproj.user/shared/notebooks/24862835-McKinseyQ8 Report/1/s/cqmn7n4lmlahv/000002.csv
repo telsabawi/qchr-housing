@@ -1,8 +1,0 @@
-"0","```r
-# Calculate the average number of days participants used substances
-average_days_used <- new_dataframe %>%
-  summarise(avg_days_used_substances = mean(in_the_last_week_how_many_days_has_the_participant_used_substances, na.rm = TRUE))
-
-# View the result
-print(average_days_used)
-```"

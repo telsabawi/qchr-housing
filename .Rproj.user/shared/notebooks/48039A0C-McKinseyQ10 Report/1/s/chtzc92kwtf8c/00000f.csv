@@ -1,4 +1,0 @@
-"0","# Convert the list-column to a numeric vector"
-"0","sum(unlist(new_dataframe$number_of_housing_applications_submitted), na.rm = TRUE)"
-"1","[1] 16
-"

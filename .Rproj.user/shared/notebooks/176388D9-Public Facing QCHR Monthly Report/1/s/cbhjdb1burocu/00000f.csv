@@ -1,9 +1,0 @@
-"0","# Install packages if they're not already installed"
-"0","if (!require(""readxl"")) install.packages(""readxl"")"
-"2","G3;Loading required package: readxl
-g"
-"0","if (!require(""dplyr"")) install.packages(""dplyr"")"
-"0",""
-"0","# Load the packages"
-"0","library(readxl)"
-"0","library(dplyr)"

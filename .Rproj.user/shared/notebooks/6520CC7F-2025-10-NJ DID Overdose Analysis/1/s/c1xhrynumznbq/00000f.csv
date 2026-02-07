@@ -1,7 +1,0 @@
-"0","# Overdispersion test"
-"0","overdispersion <- sum(residuals(poisson_model1, type = ""pearson"")^2) / df.residual(poisson_model1)"
-"0","overdispersion"
-"1","[1]"
-"1"," 7.051196"
-"1","
-"

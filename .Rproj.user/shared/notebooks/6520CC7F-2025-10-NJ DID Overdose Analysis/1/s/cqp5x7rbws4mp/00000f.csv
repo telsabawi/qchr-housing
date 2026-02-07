@@ -1,7 +1,0 @@
-"0","# Overdispersion test"
-"0","overdispersion_CO <- sum(residuals(nb_model_lag_COVID, type = ""pearson"")^2) / df.residual(nb_model_lag_COVID)"
-"0","overdispersion_CO"
-"1","[1]"
-"1"," 1.036789"
-"1","
-"

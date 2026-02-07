@@ -1,7 +1,0 @@
-"0",""
-"0","# Convictions race categories"
-"0","convictions_race_table <- Convictions %>%"
-"0","  count(Race, sort = TRUE) %>%"
-"0","  rename(`Race Category` = Race, Count = n)"
-"0",""
-"0","kable(convictions_race_table, caption = ""Race Categories in Convictions"")"

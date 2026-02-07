@@ -1,6 +1,0 @@
-"0","employment_status <- CTI_Tracker %>%"
-"0","  group_by(`Employment Status`) %>%"
-"0","  summarize(Count = n(), .groups = 'drop')"
-"0",""
-"0","# Display Employment Status Table"
-"0","kable(employment_status, col.names = c(""Employment Status"", ""Count""), caption = ""Employment Status Table"")"

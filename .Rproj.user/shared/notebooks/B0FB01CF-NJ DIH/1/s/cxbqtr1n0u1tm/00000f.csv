@@ -1,5 +1,0 @@
-"0","# Step 1: Convert to proper Date format assuming all are 2000s"
-"0","dih_df$Sentence.Date <- as.Date(dih_df$Sentence.Date, format = ""%d-%m-%y"")"
-"0",""
-"0","# Step 2: Extract the year and convert to full 4-digit format"
-"0","dih_df$Sentence.Year <- as.numeric(format(dih_df$Sentence.Date, ""%y"")) + 2000"

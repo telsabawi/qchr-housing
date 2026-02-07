@@ -1,2 +1,0 @@
-"0","statewide_data %>%"
-"0","  mutate(Expected_Arrests = sum(Arrests) * (Population / sum(Population)))"

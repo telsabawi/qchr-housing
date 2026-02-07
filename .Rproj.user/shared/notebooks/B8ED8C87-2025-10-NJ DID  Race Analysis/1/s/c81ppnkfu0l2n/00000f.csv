@@ -1,8 +1,0 @@
-"0","library(glmmTMB)"
-"0","model_zi <- glmmTMB("
-"0","  Arrest_Count ~ Race + Year_c + (1 | County) + offset(log(Population)),"
-"0","  ziformula = ~1,"
-"0","  family = nbinom2,"
-"0","  data = county_race_year"
-"0",")"
-"0","AIC(model_nb, model_zi)"

@@ -1,7 +1,0 @@
-"0","# Calculate SUD Referral Table"
-"0","sud_referral <- CTI_Tracker %>%"
-"0","  group_by(`SUD Referral`) %>%"
-"0","  summarize(Count = n(), .groups = 'drop')"
-"0",""
-"0","# Display SUD Referral Table"
-"0","kable(sud_referral, col.names = c(""SUD Referral"", ""Count""), caption = ""SUD Referral Table"")"
